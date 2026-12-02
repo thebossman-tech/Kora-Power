@@ -232,4 +232,8 @@ if (require.main === module) {
   );
   process.on("SIGTERM", () => server.close(() => process.exit(0)));
 }
-module.exports = { createApp };
+// Export the Express app for Vercel.
+module.exports = createApp();
+
+// Preserve the factory used by our tests.
+module.exports.createApp = createApp;
