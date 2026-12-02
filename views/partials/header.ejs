@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="<%= description %>"><meta name="theme-color" content="#f5f5f0">
+  <meta property="og:title" content="<%= title %>"><meta property="og:description" content="<%= description %>"><meta property="og:type" content="website">
+  <title><%= title %></title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;550;600;650;700&family=Manrope:wght@400;500;600;650;700;750;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css"><script src="/app.js" defer></script>
+</head>
+<body class="page-<%= page %>">
+<a href="#main" class="skip-link">Skip to content</a>
+<header class="site-header">
+  <a class="wordmark" href="/" aria-label="KORA home">KORA<span class="logo-symbol" aria-hidden="true">✳︎</span></a>
+  <button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false"><span class="menu-label">Menu</span><span class="menu-lines" aria-hidden="true"></span></button>
+  <nav id="main-nav" aria-label="Main navigation">
+    <% for (const [id, href, label] of [['index','/','Home'],['about','/about','About'],['gallery','/gallery','Gallery'],['contact','/contact','Contact']]) { %>
+      <a href="<%= href %>" <% if(page === id) { %>aria-current="page"<% } %>><%= label %></a>
+    <% } %>
+  </nav>
+  <a class="header-cta" href="/#power-planner">Find your power <span class="mini-sun" aria-hidden="true">✳︎</span></a>
+</header>

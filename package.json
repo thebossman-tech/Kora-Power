@@ -1,0 +1,20 @@
+{
+  "name": "kora-portable-power",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Four-page portable energy product experience built with Node.js, Express and EJS.",
+  "engines": {
+    "node": ">=22 <25"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "ejs": "^3.1.10",
+    "helmet": "^8.1.0",
+    "express-rate-limit": "^8.2.1"
+  }
+}
