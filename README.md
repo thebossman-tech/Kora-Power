@@ -151,7 +151,6 @@ Browser QA results are recorded in `docs/VERIFICATION.md` after inspection. Live
 
 > KORA is a four-page portable-energy concept website combining responsive brand design with a Node.js/Express backend. I implemented reusable server-rendered templates, a filterable gallery, product comparison, a server-calculated power planner and validated enquiry handling. The project demonstrates how I connect product storytelling with practical web functionality.
 
-Use this description only after you have run the app and can explain the work, including where assistance was used. See the learning guide to build that understanding.
 
 ## References
 
